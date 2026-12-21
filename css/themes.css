@@ -1,0 +1,67 @@
+/* GardenGuru — Theme variables */
+:root {
+  --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, monospace;
+
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.12);
+  --transition: 0.18s ease;
+
+  /* Light (default) */
+  --bg: #f4f6f3;
+  --bg-elevated: #ffffff;
+  --bg-muted: #eef1ec;
+  --border: #d8ddd4;
+  --text: #1a2118;
+  --text-muted: #5c6b57;
+  --text-inverse: #ffffff;
+
+  --primary: #2f6b3a;
+  --primary-hover: #255a2f;
+  --primary-soft: #e6f2e8;
+
+  --accent: #c17a2e;
+  --danger: #c0392b;
+  --danger-soft: #fdecea;
+  --success: #1e7a3a;
+  --warning: #b7791f;
+
+  --status-growing: #2f6b3a;
+  --status-harvesting: #c17a2e;
+  --status-established: #2c5aa0;
+  --status-dormant: #6b7280;
+  --status-deceased: #9b2c2c;
+
+  --nav-width: 240px;
+}
+
+[data-theme="dark"] {
+  --bg: #121612;
+  --bg-elevated: #1c221c;
+  --bg-muted: #252b25;
+  --border: #333b33;
+  --text: #e8eee6;
+  --text-muted: #9aab96;
+  --text-inverse: #121612;
+
+  --primary: #5cb86a;
+  --primary-hover: #6fd07e;
+  --primary-soft: #1a2e1e;
+
+  --accent: #e0a050;
+  --danger: #e57373;
+  --danger-soft: #3a1f1f;
+  --success: #66bb6a;
+  --warning: #ffb74d;
+
+  --status-growing: #5cb86a;
+  --status-harvesting: #e0a050;
+  --status-established: #64b5f6;
+  --status-dormant: #9e9e9e;
+  --status-deceased: #ef9a9a;
+
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.45);
+}

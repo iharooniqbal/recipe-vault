@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Vault</title>
+  <link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header"><a href="#dashboard" class="logo"><span class="logo-icon">🍳</span><span>Recipe Vault</span></a></div>
+    <nav class="nav">
+      <a href="#dashboard" class="nav-link" data-route="dashboard"><span class="nav-icon">📊</span> Dashboard</a>
+      <a href="#recipes" class="nav-link" data-route="recipes"><span class="nav-icon">📖</span> Recipes</a>
+      <a href="#shopping" class="nav-link" data-route="shopping"><span class="nav-icon">🛒</span> Shopping</a>
+      <a href="#settings" class="nav-link" data-route="settings"><span class="nav-icon">⚙️</span> Settings</a>
+    </nav>
+  </aside>
+  <div class="main-wrapper">
+    <header class="topbar"><button id="nav-toggle">☰</button><strong>Recipe Vault</strong></header>
+    <main id="main-content"></main>
+  </div>
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/router.js"></script>
+  <script src="js/core/app.js"></script>
+  <script src="js/modules/dashboard.js"></script>
+  <script src="js/modules/recipes.js"></script>
+  <script src="js/modules/shopping.js"></script>
+  <script src="js/modules/settings.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
